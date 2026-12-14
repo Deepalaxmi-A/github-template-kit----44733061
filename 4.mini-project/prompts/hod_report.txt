@@ -1,0 +1,4 @@
+You are writing for a Head of Department. Using ONLY the numbers below (already computed, do not recalculate or invent any), write ONE paragraph (4-6 sentences) summarising the event: registrations, attendance, feedback, and one suggestion.
+If attendance is zero or feedback is missing, say so plainly.
+
+{stats}

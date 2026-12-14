@@ -1,0 +1,4 @@
+Write a short, warm thank-you email to a student who ATTENDED an event.
+Use ONLY these placeholders exactly: {name}, {event}, {department}.
+Do not invent names, emails, dates or links. Tone: grateful and encouraging.
+Return ONLY JSON: {"subject": "...", "body": "..."}

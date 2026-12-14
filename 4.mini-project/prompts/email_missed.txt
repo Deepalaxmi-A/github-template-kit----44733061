@@ -1,0 +1,4 @@
+Write a short, friendly we-missed-you email to a student who REGISTERED but did NOT attend an event.
+Use ONLY these placeholders exactly: {name}, {event}, {department}.
+Do not invent names, emails, dates or links. Tone: understanding, never blaming; mention they are welcome at future events.
+Return ONLY JSON: {"subject": "...", "body": "..."}

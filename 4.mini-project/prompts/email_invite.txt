@@ -1,0 +1,4 @@
+Write a short, enthusiastic invitation email for a NEW upcoming event.
+Use ONLY these placeholders exactly: {name}, {event}, {department}.
+Do not invent names, emails, dates, venues or links. Tone: inviting and professional.
+Return ONLY JSON: {"subject": "...", "body": "..."}

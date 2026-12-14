@@ -1,0 +1,151 @@
+reg_id,event_name,department,year_of_study,registered_on,attended,feedback_score
+R001,AI Workshop,CSE,2,2026-09-15,No,
+R002,Web Dev Bootcamp,CSE,4,2026-09-03,Yes,1
+R003,AI Workshop,CSE,2,2026-10-05,Yes,1
+R004,Cyber Security Seminar,ECE,2,2026-09-28,Yes,1
+R005,Data Science Talk,IT,3,2026-09-07,Yes,
+R006,AI Workshop,EEE,3,2026-09-03,Yes,5
+R007,Cyber Security Seminar,Civil,1,2026-10-06,Yes,
+R008,Data Science Talk,Civil,3,2026-10-07,No,
+R009,Web Dev Bootcamp,CSE,1,2026-09-15,Yes,3
+R010,AI Workshop,EEE,2,2026-09-24,Yes,3
+R011,Data Science Talk,ECE,2,2026-10-05,Yes,1
+R012,Web Dev Bootcamp,ECE,2,2026-09-21,Yes,5
+R013,AI Workshop,ECE,3,2026-09-26,No,
+R014,Data Science Talk,CSE,3,2026-09-14,Yes,
+R015,Cyber Security Seminar,EEE,4,2026-09-10,No,
+R016,Data Science Talk,ECE,4,2026-10-08,Yes,3
+R017,Cyber Security Seminar,IT,4,2026-09-06,Yes,
+R018,AI Workshop,CSE,1,2026-09-25,Yes,4
+R019,Cyber Security Seminar,Civil,3,2026-10-06,No,
+R020,AI Workshop,CSE,3,2026-09-08,Yes,3
+R021,Data Science Talk,EEE,2,2026-10-03,Yes,3
+R022,AI Workshop,IT,2,2026-09-10,No,
+R023,Data Science Talk,ECE,1,2026-10-09,Yes,5
+R024,Data Science Talk,EEE,3,2026-09-16,Yes,
+R025,AI Workshop,ECE,1,2026-09-06,No,
+R026,Cyber Security Seminar,CSE,2,2026-09-09,No,
+R027,Cyber Security Seminar,Civil,4,2026-09-14,Yes,5
+R028,Cloud Computing Bootcamp,ECE,3,2026-09-26,No,
+R029,Data Science Talk,EEE,4,2026-09-08,No,
+R030,Web Dev Bootcamp,ECE,2,2026-10-08,Yes,5
+R031,Web Dev Bootcamp,CSE,1,2026-09-03,Yes,2
+R032,Data Science Talk,CSE,2,2026-10-05,Yes,4
+R033,Web Dev Bootcamp,Civil,4,2026-09-13,Yes,4
+R034,AI Workshop,CSE,4,2026-09-04,Yes,4
+R035,AI Workshop,CSE,2,2026-09-13,Yes,1
+R036,Web Dev Bootcamp,Civil,4,2026-09-16,Yes,3
+R037,AI Workshop,EEE,1,2026-09-04,No,
+R038,Cloud Computing Bootcamp,CSE,1,2026-09-16,No,
+R039,Web Dev Bootcamp,EEE,1,2026-09-11,Yes,4
+R040,Cyber Security Seminar,CSE,3,2026-09-30,No,
+R041,Data Science Talk,EEE,4,2026-09-10,Yes,5
+R042,Web Dev Bootcamp,IT,1,2026-09-21,Yes,5
+R043,AI Workshop,CSE,2,2026-09-04,Yes,5
+R044,Cloud Computing Bootcamp,CSE,2,2026-09-05,No,
+R045,Cloud Computing Bootcamp,CSE,2,2026-09-26,No,
+R046,AI Workshop,Civil,1,2026-09-27,Yes,5
+R047,Cloud Computing Bootcamp,Civil,3,2026-09-17,No,
+R048,Web Dev Bootcamp,IT,4,2026-09-21,Yes,3
+R049,AI Workshop,CSE,1,2026-09-05,Yes,
+R050,Cloud Computing Bootcamp,ECE,3,2026-09-09,No,
+R051,Data Science Talk,CSE,3,2026-09-19,No,
+R052,Web Dev Bootcamp,EEE,3,2026-10-10,No,
+R053,Cloud Computing Bootcamp,CSE,3,2026-09-07,No,
+R054,Web Dev Bootcamp,IT,2,2026-09-18,Yes,5
+R055,Data Science Talk,Civil,4,2026-09-17,Yes,3
+R056,AI Workshop,CSE,1,2026-09-22,Yes,1
+R057,Web Dev Bootcamp,IT,1,2026-09-08,Yes,4
+R058,AI Workshop,ECE,2,2026-09-28,Yes,5
+R059,Web Dev Bootcamp,CSE,3,2026-09-14,Yes,1
+R060,Web Dev Bootcamp,CSE,2,2026-09-16,Yes,4
+R061,Web Dev Bootcamp,ECE,1,2026-09-12,No,
+R062,Data Science Talk,EEE,2,2026-09-18,No,
+R063,Web Dev Bootcamp,CSE,2,2026-09-13,Yes,4
+R064,Cyber Security Seminar,IT,2,2026-09-02,Yes,2
+R065,Web Dev Bootcamp,EEE,3,2026-10-03,Yes,3
+R066,Cyber Security Seminar,Civil,2,2026-10-08,Yes,3
+R067,Data Science Talk,CSE,4,2026-10-09,Yes,3
+R068,Cloud Computing Bootcamp,CSE,4,2026-10-07,No,
+R069,Web Dev Bootcamp,IT,2,2026-09-24,Yes,5
+R070,Cyber Security Seminar,CSE,3,2026-10-10,No,
+R071,Data Science Talk,CSE,3,2026-10-03,No,
+R072,Data Science Talk,EEE,2,2026-09-13,Yes,5
+R073,Cyber Security Seminar,EEE,3,2026-09-26,Yes,
+R074,Cloud Computing Bootcamp,CSE,3,2026-09-19,No,
+R075,Web Dev Bootcamp,EEE,3,2026-09-30,No,
+R076,Cyber Security Seminar,EEE,1,2026-09-19,Yes,2
+R077,Cloud Computing Bootcamp,Civil,3,2026-09-06,No,
+R078,Web Dev Bootcamp,IT,1,2026-09-16,Yes,1
+R079,Cyber Security Seminar,Civil,1,2026-09-30,No,
+R080,Cyber Security Seminar,Civil,4,2026-09-16,Yes,4
+R081,Web Dev Bootcamp,CSE,1,2026-09-28,No,
+R082,Web Dev Bootcamp,ECE,4,2026-09-04,No,
+R083,Cloud Computing Bootcamp,ECE,1,2026-09-30,No,
+R084,Web Dev Bootcamp,EEE,3,2026-09-29,Yes,
+R085,Cloud Computing Bootcamp,Civil,4,2026-10-06,No,
+R086,Cyber Security Seminar,ECE,4,2026-09-29,No,
+R087,Data Science Talk,ECE,3,2026-10-04,No,
+R088,Cyber Security Seminar,ECE,2,2026-09-18,Yes,3
+R089,Data Science Talk,IT,1,2026-09-09,No,
+R090,Web Dev Bootcamp,ECE,1,2026-09-27,Yes,2
+R091,Cyber Security Seminar,IT,4,2026-09-25,Yes,2
+R092,Cloud Computing Bootcamp,CSE,4,2026-10-01,No,
+R093,AI Workshop,IT,2,2026-10-02,Yes,4
+R094,Web Dev Bootcamp,IT,4,2026-09-11,Yes,3
+R095,Cyber Security Seminar,ECE,1,2026-09-26,No,
+R096,Cloud Computing Bootcamp,Civil,1,2026-09-06,No,
+R097,Cyber Security Seminar,ECE,2,2026-09-04,No,
+R098,Data Science Talk,EEE,4,2026-09-18,Yes,3
+R099,Cyber Security Seminar,IT,4,2026-09-02,No,
+R100,Cloud Computing Bootcamp,CSE,3,2026-09-15,No,
+R101,AI Workshop,CSE,2,2026-09-13,No,
+R102,AI Workshop,Civil,2,2026-09-30,Yes,1
+R103,Data Science Talk,IT,2,2026-09-20,Yes,1
+R104,AI Workshop,Civil,4,2026-09-13,Yes,4
+R105,AI Workshop,Civil,3,2026-10-09,Yes,1
+R106,AI Workshop,Civil,3,2026-10-05,No,
+R107,Cyber Security Seminar,IT,4,2026-10-02,Yes,1
+R108,AI Workshop,EEE,4,2026-09-10,No,
+R109,Cyber Security Seminar,ECE,3,2026-10-10,No,
+R110,Cloud Computing Bootcamp,EEE,4,2026-09-28,No,
+R111,Cloud Computing Bootcamp,IT,3,2026-09-16,No,
+R112,AI Workshop,IT,2,2026-09-30,No,
+R113,Cloud Computing Bootcamp,Civil,4,2026-09-22,No,
+R114,AI Workshop,EEE,2,2026-10-02,No,
+R115,Web Dev Bootcamp,IT,3,2026-09-18,No,
+R116,Cloud Computing Bootcamp,IT,1,2026-10-04,No,
+R117,Web Dev Bootcamp,CSE,2,2026-10-01,Yes,5
+R118,Cyber Security Seminar,EEE,1,2026-09-19,No,
+R119,Web Dev Bootcamp,EEE,3,2026-10-01,Yes,5
+R120,Cloud Computing Bootcamp,Civil,3,2026-09-28,No,
+R121,Cloud Computing Bootcamp,IT,3,2026-09-30,No,
+R122,Data Science Talk,IT,3,2026-09-08,Yes,2
+R123,Cloud Computing Bootcamp,ECE,2,2026-09-14,No,
+R124,Cyber Security Seminar,IT,3,2026-09-07,No,
+R125,Web Dev Bootcamp,IT,2,2026-09-18,Yes,1
+R126,AI Workshop,CSE,4,2026-09-07,Yes,2
+R127,AI Workshop,Civil,2,2026-09-04,Yes,3
+R128,Data Science Talk,EEE,1,2026-10-07,Yes,4
+R129,AI Workshop,ECE,1,2026-09-16,Yes,3
+R130,AI Workshop,Civil,2,2026-10-04,No,
+R131,Cyber Security Seminar,EEE,3,2026-10-08,No,
+R132,Cyber Security Seminar,IT,2,2026-10-11,Yes,1
+R133,Web Dev Bootcamp,IT,1,2026-09-11,Yes,2
+R134,AI Workshop,EEE,1,2026-09-15,Yes,3
+R135,Data Science Talk,IT,4,2026-09-05,No,
+R136,Web Dev Bootcamp,IT,2,2026-09-28,No,
+R137,AI Workshop,Civil,2,2026-09-05,Yes,3
+R138,AI Workshop,ECE,3,2026-09-29,No,
+R139,AI Workshop,EEE,4,2026-09-29,Yes,3
+R140,AI Workshop,Civil,3,2026-09-02,Yes,3
+R141,AI Workshop,ECE,1,2026-09-18,No,
+R142,Cloud Computing Bootcamp,CSE,2,2026-10-01,No,
+R143,Cloud Computing Bootcamp,EEE,3,2026-09-12,No,
+R144,Cloud Computing Bootcamp,EEE,4,2026-09-06,No,
+R145,Cyber Security Seminar,IT,2,2026-09-22,Yes,1
+R146,Cyber Security Seminar,EEE,1,2026-09-30,Yes,
+R147,AI Workshop,IT,1,2026-10-05,Yes,4
+R148,Cyber Security Seminar,EEE,4,2026-10-11,Yes,5
+R149,Cyber Security Seminar,CSE,4,2026-10-02,Yes,3
+R150,AI Workshop,Mechanical,3,2026-09-20,Yes,4
